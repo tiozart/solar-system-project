@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Mercury",
+    "mass": 3.30e23,
+    "distance_from_sun": 57.9e6,
+    "moons": []
+  },
+  {
+    "name": "Venus",
+    "mass": 4.87e24,
+    "distance_from_sun": 108.2e6,
+    "moons": []
+  },
+  {
+    "name": "Earth",
+    "mass": 5.97e24,
+    "distance_from_sun": 149.6e6,
+    "moons": ["Moon"]
+  },
+  {
+    "name": "Mars",
+    "mass": 6.42e23,
+    "distance_from_sun": 227.9e6,
+    "moons": ["Phobos", "Deimos"]
+  },
+  {
+    "name": "Jupiter",
+    "mass": 1.90e27,
+    "distance_from_sun": 778.5e6,
+    "moons": ["Io", "Europa", "Ganymede", "Callisto"]
+  },
+  {
+    "name": "Saturn",
+    "mass": 5.68e26,
+    "distance_from_sun": 1434e6,
+    "moons": ["Titan", "Enceladus", "Mimas", "Rhea"]
+  },
+  {
+    "name": "Uranus",
+    "mass": 8.68e25,
+    "distance_from_sun": 2871e6,
+    "moons": ["Titania", "Oberon", "Umbriel", "Ariel"]
+  },
+  {
+    "name": "Neptune",
+    "mass": 1.02e26,
+    "distance_from_sun": 4495e6,
+    "moons": ["Triton", "Proteus"]
+  }
+]
